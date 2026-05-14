@@ -1,0 +1,2 @@
+Text analytics is the process of converting unstructured text into meaningful data for analysis.
+Natural Language Processing helps computers understand human language.
